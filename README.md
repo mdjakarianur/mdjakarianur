@@ -17,7 +17,7 @@ Whether you're looking for a mobile app, web-based platform, or enterprise softw
 - 👨‍💻 All of my projects are available at [Md Jakaria Nur](https://www.mdjakarianur.com)
 
 - 📝 I regularly write articles on Programming at [Md Jakaria Nur](https://www.mdjakarianur.com/blogs)
-- 📫 How to reach me **info.mdjakarianur@gmail.com** 
+- 📫 How to reach me **info@mdjakarianur.com** 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
